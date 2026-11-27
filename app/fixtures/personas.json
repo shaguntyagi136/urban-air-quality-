@@ -1,0 +1,163 @@
+[
+  {
+    "user_id": "persona_rohan",
+    "name": "Rohan",
+    "persona_tag": "College Student · Noida (90m Bike + Evening Run)",
+    "city": "Noida",
+    "latitude": 28.5355,
+    "longitude": 77.3910,
+    "budget_tier": "zero_cost",
+    "has_hepa_purifier": false,
+    "has_indoor_sensor": false,
+    "vulnerable_members": [],
+    "cumulative_co2_saved_kg": 1.4,
+    "completed_actions": [],
+    "routine_blocks": [
+      {
+        "block_id": "rohan_sleep",
+        "label": "Night Sleep (Indoors)",
+        "start_hour": 0,
+        "duration_hours": 7.5,
+        "activity_type": "sleep",
+        "intensity": "sleep",
+        "microenvironment": "indoor_unfiltered"
+      },
+      {
+        "block_id": "rohan_commute_am",
+        "label": "Morning Motorcycle Commute (16 km)",
+        "start_hour": 8,
+        "duration_hours": 0.75,
+        "activity_type": "commute",
+        "intensity": "light_commute",
+        "microenvironment": "open_roadway",
+        "commute_mode": "motorcycle",
+        "commute_distance_km": 16.0,
+        "occupancy": 1
+      },
+      {
+        "block_id": "rohan_campus",
+        "label": "College Classes & Library",
+        "start_hour": 9,
+        "duration_hours": 7.5,
+        "activity_type": "indoor_work",
+        "intensity": "sedentary",
+        "microenvironment": "indoor_unfiltered"
+      },
+      {
+        "block_id": "rohan_commute_pm",
+        "label": "Evening Motorcycle Commute (16 km)",
+        "start_hour": 17,
+        "duration_hours": 0.75,
+        "activity_type": "commute",
+        "intensity": "light_commute",
+        "microenvironment": "open_roadway",
+        "commute_mode": "motorcycle",
+        "commute_distance_km": 16.0,
+        "occupancy": 1
+      },
+      {
+        "block_id": "rohan_run",
+        "label": "Evening Outdoor Park Run",
+        "start_hour": 18,
+        "duration_hours": 1.0,
+        "activity_type": "exercise",
+        "intensity": "vigorous",
+        "microenvironment": "outdoor_unmasked"
+      },
+      {
+        "block_id": "rohan_home_evening",
+        "label": "Home Study & Dinner",
+        "start_hour": 19,
+        "duration_hours": 6.5,
+        "activity_type": "indoor_home",
+        "intensity": "sedentary",
+        "microenvironment": "indoor_unfiltered"
+      }
+    ]
+  },
+  {
+    "user_id": "persona_sharma",
+    "name": "Sharma Family",
+    "persona_tag": "4-Member Household · Delhi (Elderly Asthma + 7yo Child)",
+    "city": "Delhi",
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "budget_tier": "device_enabled",
+    "has_hepa_purifier": true,
+    "has_indoor_sensor": false,
+    "vulnerable_members": ["Elderly Parent (Asthma)", "7-Year-Old Child"],
+    "cumulative_co2_saved_kg": 3.2,
+    "completed_actions": ["HEPA_BEDROOM_NIGHT"],
+    "routine_blocks": [
+      {
+        "block_id": "sharma_sleep",
+        "label": "Night Sleep (Bedroom HEPA On)",
+        "start_hour": 0,
+        "duration_hours": 8.0,
+        "activity_type": "sleep",
+        "intensity": "sleep",
+        "microenvironment": "indoor_hepa"
+      },
+      {
+        "block_id": "sharma_morning_home",
+        "label": "Morning Family Routine & School Prep",
+        "start_hour": 8,
+        "duration_hours": 1.0,
+        "activity_type": "indoor_home",
+        "intensity": "sedentary",
+        "microenvironment": "indoor_unfiltered"
+      },
+      {
+        "block_id": "sharma_commute_am",
+        "label": "Morning Car Commute (AC Recirculate, 14 km)",
+        "start_hour": 9,
+        "duration_hours": 0.75,
+        "activity_type": "commute",
+        "intensity": "sedentary",
+        "microenvironment": "car_ac_recirculate",
+        "commute_mode": "petrol_sedan",
+        "commute_distance_km": 14.0,
+        "occupancy": 2
+      },
+      {
+        "block_id": "sharma_daytime",
+        "label": "Office / Indoor School & Home",
+        "start_hour": 10,
+        "duration_hours": 7.5,
+        "activity_type": "indoor_work",
+        "intensity": "sedentary",
+        "microenvironment": "indoor_unfiltered"
+      },
+      {
+        "block_id": "sharma_commute_pm",
+        "label": "Evening Car Commute (AC Recirculate, 14 km)",
+        "start_hour": 18,
+        "duration_hours": 0.75,
+        "activity_type": "commute",
+        "intensity": "sedentary",
+        "microenvironment": "car_ac_recirculate",
+        "commute_mode": "petrol_sedan",
+        "commute_distance_km": 14.0,
+        "occupancy": 2
+      },
+      {
+        "block_id": "sharma_evening_play",
+        "label": "Child Outdoor Park Play (30 min)",
+        "start_hour": 17,
+        "duration_hours": 0.5,
+        "activity_type": "exercise",
+        "intensity": "moderate",
+        "microenvironment": "outdoor_unmasked"
+      },
+      {
+        "block_id": "sharma_night_home",
+        "label": "Evening Family Time (Living Room Unfiltered)",
+        "start_hour": 19,
+        "duration_hours": 5.5,
+        "activity_type": "indoor_home",
+        "intensity": "sedentary",
+        "microenvironment": "indoor_unfiltered"
+      }
+    ]
+  }
+]
